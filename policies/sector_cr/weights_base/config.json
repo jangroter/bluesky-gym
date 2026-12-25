@@ -1,0 +1,19 @@
+{
+  "name": "weights_base",
+  "origin": "models/sac_cr_hrl/weights_base",
+  "md5": "56fd1d7c40e1be436225166eb2e189dd",
+  "num_heads": 5,
+  "hidden_dims": [
+    256,
+    256
+  ],
+  "layer_norm": false,
+  "activation": "relu",
+  "max_neighbours": 10,
+  "d_heading": 22.5,
+  "d_velocity": 6.666666666666667,
+  "center": [
+    51.990426702297746,
+    4.376124857109851
+  ]
+}

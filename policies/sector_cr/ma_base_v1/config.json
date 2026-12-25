@@ -1,0 +1,20 @@
+{
+  "name": "ma_base_v1",
+  "origin": "BlueSkyHRL plugins/CRTools/weights, models/sac_cr_hrl/weights_final",
+  "md5": "4e2e20ca8e0f333b0cd3844bc7e31374",
+  "num_heads": 5,
+  "hidden_dims": [
+    512,
+    256,
+    128
+  ],
+  "layer_norm": true,
+  "activation": "silu",
+  "max_neighbours": 10,
+  "d_heading": 22.5,
+  "d_velocity": 6.666666666666667,
+  "center": [
+    51.990426702297746,
+    4.376124857109851
+  ]
+}
